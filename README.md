@@ -12,6 +12,18 @@ depender de que una librería de terceros siga existiendo o cambie de API.
 
 ---
 
+## Proyectos de este repositorio
+
+| Carpeta | Proyecto |
+|---|---|
+| `src/` + `platformio.ini` (raíz) | **Robot IA** — el que describe el resto de este documento |
+| [`robot_car_s3/`](robot_car_s3) | **Carrito robótico**: cámara 5 MP, L298N con 4 motores, PCA9685 con 4 servos de suspensión y panel web. Sin IMU y sin IA, control manual. Ver [`robot_car_s3/README.md`](robot_car_s3/README.md) y [`docs/ROBOT_CAR_WIRING.md`](docs/ROBOT_CAR_WIRING.md) |
+
+Son **dos proyectos independientes**: cada uno tiene su `platformio.ini`, su
+mapa de pines y sus pruebas. Compilar o modificar uno no toca al otro.
+
+---
+
 ## Estado de la verificación
 
 | Comprobación | Resultado |
